@@ -25,4 +25,4 @@
 To get started with the latest version of the sniper, please visit the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                                            
+                                                             
